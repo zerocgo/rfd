@@ -12,8 +12,9 @@ repository = "https://github.com/zerocgo/rfd"
 license = "MIT"
 
 [workspace.dependencies]
+raw-window-handle = "0.6"
 rfd = { version = "0.18", default-features = false, features = ["common-controls-v6", "xdg-portal"] }
-scarf = { git = "https://github.com/ekesti/scarf", rev = "7af0f5a" }
+scarf = { git = "https://github.com/ekesti/scarf", rev = "2dcade6" }
 
 [workspace.lints.clippy]
 all = { level = "warn", priority = -1 }

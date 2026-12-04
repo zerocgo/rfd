@@ -11,6 +11,7 @@ crate-type = ["cdylib", "rlib"]
 name = "zerocgo_rfd"
 
 [dependencies]
+raw-window-handle.workspace = true
 rfd.workspace = true
 scarf.workspace = true
 
