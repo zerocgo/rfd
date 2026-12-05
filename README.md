@@ -5,7 +5,7 @@
 
 Zero-`cgo` Go bindings for [`rfd`](https://github.com/PolyMeilex/rfd) powered by [`scarf`](https://github.com/ekesti/scarf).
 
-Opens native file, folder, and message dialogs with `CGO_ENABLED=0` across 64-bit `linux` (pure-Rust D-Bus `xdg-desktop-portal`, no GTK dependency), `darwin` (AppKit), and `windows` (COM / Common Controls v6) on `amd64` and `arm64`.
+Opens native file, folder, and message dialogs with `CGO_ENABLED=0` across 64-bit `linux` (pure-Rust D-Bus `xdg-desktop-portal`, no GTK dependency), `darwin` (AppKit), and `windows` (Win32 / COM) on `amd64` and `arm64`.
 
 #### Usage
 
