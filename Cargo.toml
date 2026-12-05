@@ -14,7 +14,7 @@ license = "MIT"
 [workspace.dependencies]
 raw-window-handle = "0.6"
 rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
-scarf = { git = "https://github.com/ekesti/scarf", rev = "2dcade6" }
+scarf = { git = "https://github.com/ekesti/scarf", rev = "f65b122" }
 
 [workspace.lints.clippy]
 all = { level = "warn", priority = -1 }
